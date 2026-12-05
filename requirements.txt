@@ -1,0 +1,11 @@
+ultralytics==8.4.216
+sahi==0.14.0
+rasterio==1.5.2
+affine==3.0.1
+numpy==2.5.4
+pillow==13.0.0
+scipy==1.18.1
+shapely==2.2.0
+PyYAML==6.0.3
+psutil==7.2.2
+ezdxf==1.4.5
